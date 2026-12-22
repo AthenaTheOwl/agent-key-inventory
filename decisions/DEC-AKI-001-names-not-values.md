@@ -1,4 +1,4 @@
-# DEC-AKI-001 — inventory names and locations, never values
+# DEC-AKI-001: inventory names and locations, never values
 
 ## Status
 

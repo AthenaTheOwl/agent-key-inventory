@@ -1,4 +1,4 @@
-# AGENTS.md — agent-key-inventory
+# AGENTS.md: agent-key-inventory
 
 Operating contract for AI agents working in this repo. Conventions match the rest of the AthenaTheOwl portfolio.
 
